@@ -76,15 +76,41 @@ Follow these steps to install MediaExport Master:
 ## 📸 Screenshots
 
 1. **🛠️ Admin Page Interface**:
-   ![🛠️ Admin Page UI](screenshot-admin-ui.png)
+   ![🛠️ Admin Page UI](https://github.com/iAtifSyed/mediaexport-master/blob/main/MEM-1.png)
 
 2. **📋 Export Results Displayed On-Screen**:
-   ![📋 Export Display](screenshot-export-display.png)
+   ![📋 Export Display](https://github.com/iAtifSyed/mediaexport-master/blob/main/MEM-2.png)
 
 3. **📄 Exported CSV File Example**:
-   ![📄 Exported CSV](screenshot-exported-csv.png)
+   ![📄 Exported CSV](https://github.com/iAtifSyed/mediaexport-master/blob/main/MEM-2.png)
 
 ---
+
+
+Here’s a changelog for the plugin to track its updates and enhancements:
+
+---
+
+# 📜 MediaExport Master Changelog
+
+## 📅 Version 1.0.0 – Initial Release (December 11, 2024)
+
+### 🎉 New Features:
+- 🎛️ **Metadata Selection**: Export custom metadata fields like ID, Title, URL, Alt Text, and more.
+- 👤 **Author Filtering**: Filter media exports by specific authors or all authors.
+- 📄 **Export Options**: Export data as a CSV file or display results directly in the admin interface.
+- 🌀 **Tailwind CSS Integration**: Responsive UI designed using the Tailwind CSS framework.
+- 🛠️ **Dynamic Sidebar**: Includes donation links, rating options, support links, and developer info.
+- 📜 **Wiki & Documentation**: Comprehensive guides for installation, features, and troubleshooting.
+
+### 🔧 Fixes & Optimizations:
+- Optimized plugin performance for smoother export processes.
+- Ensured compatibility with the latest WordPress version.
+
+---
+
+Let me know if you’d like to include more details or create additional sections like “Planned Updates” or “Known Issues”! 🎯
+
 
 ## ❓ FAQs
 
