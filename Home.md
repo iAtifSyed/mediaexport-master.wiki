@@ -116,12 +116,12 @@ Follow these steps to install MediaExport Master:
 
 If you need 🤝 support or have feedback, use the following options:
 
-- **👨‍💻 Hire Me**: [🔗 Hire me on a project](https://yourportfolio.com)
-- **☕ Donate**: [🔗 Buy me a Coffee](https://www.paypal.com/donate?business=your-paypal-email@example.com)
+- **👨‍💻 Hire Me**: [🔗 Hire me on a project](https://iatifsyed.github.io/)
+- **☕ Donate**: [🔗 Buy me a Coffee](https://www.paypal.com/donate?business=atifsyedlive@gmail.com)
 - **⭐ Leave a Rating**: [🔗 Rate on WordPress.org](https://wordpress.org/support/plugin/mediaexport-master/reviews/)
-- **🐦 Tweet Me**: [🔗 @YourTwitterHandle](https://twitter.com/YourTwitterHandle)
-- **🎫 Create Support Ticket**: [🔗 Support Portal](https://yourwebsite.com/support)
-- **✉️ Email Me**: [🔗 Write an Email](mailto:your-email@example.com)
+- **🐦 Tweet Me**: [🔗 @YourTwitterHandle](https://twitter.com/iamatifsyed)
+- **🎫 Create Support Ticket**: [🔗 Support Portal](https://wordpress.org/support/plugin/mediaexport-master/)
+- **✉️ Email Me**: [🔗 Write an Email](mailto:atifsyedlive@gmail.com)
 
 ---
 
