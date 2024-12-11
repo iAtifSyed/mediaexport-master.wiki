@@ -1,0 +1,137 @@
+# 🖼️ MediaExport Master Plugin Wiki
+
+Welcome to the official Wiki for the **MediaExport Master** WordPress plugin. This plugin enables users to export 🗂️ media library data with customizable 📋 metadata fields and filtering options. Below, you'll find detailed 📚 documentation for 🛠️ installation, ⭐ features, 🧭 usage, 🛠️ troubleshooting, and more.
+
+---
+
+## 📑 Table of Contents
+
+1. [🔍 Overview](#overview)
+2. [✨ Features](#features)
+3. [📥 Installation Guide](#installation-guide)
+4. [🛠️ Usage Instructions](#usage-instructions)
+5. [📸 Screenshots](#screenshots)
+6. [❓ FAQs](#faqs)
+7. [⚙️ Troubleshooting](#troubleshooting)
+8. [💬 Support and Feedback](#support-and-feedback)
+9. [👨‍💻 Developer Info](#developer-info)
+
+---
+
+## 🔍 Overview
+
+MediaExport Master is a 💪 powerful and 🤩 intuitive WordPress plugin that simplifies the process of exporting 🖼️ media library data. With advanced 🎛️ filtering options and seamless 🌀 Tailwind CSS integration, the plugin is designed for 👩‍💻 developers and 🧑‍💻 non-technical users alike.
+
+---
+
+## ✨ Features
+
+- **📝 Custom Metadata Export**: Choose from various metadata fields such as 🏷️ Title, 🖼️ Alt Text, 🖊️ Description, and more.
+- **👤 Filter by Author**: Export data for a specific 👩‍💻 author or all 🧑‍💻 authors.
+- **📂 Export Formats**: Export data as a 📄 CSV file or display it directly on the admin page.
+- **📱 Responsive UI**: Designed with 🌀 Tailwind CSS for a modern, clean look.
+- **📜 Dynamic Sidebar**: Features 👨‍💻 author support options, ☕ donation links, and ✉️ contact details.
+
+---
+
+## 📥 Installation Guide
+
+Follow these steps to install MediaExport Master:
+
+1. **⬇️ Download the Plugin**:
+   - Obtain the plugin 📦 ZIP file from the official WordPress 🏠 repository or GitHub.
+
+2. **📤 Upload the Plugin**:
+   - Log in to your WordPress 🖥️ dashboard.
+   - Navigate to `🔌 Plugins > ➕ Add New`.
+   - Click `📤 Upload Plugin` and select the 📦 ZIP file.
+
+3. **✅ Activate the Plugin**:
+   - After 🛠️ installation, click `✅ Activate` to enable MediaExport Master.
+
+4. **✔️ Verify Installation**:
+   - Navigate to `🖼️ Media > MediaExport Master` in the WordPress 🏠 admin menu.
+
+---
+
+## 🛠️ Usage Instructions
+
+1. **🔑 Access the Plugin**:
+   - Go to the WordPress dashboard and navigate to `🖼️ Media > MediaExport Master`.
+
+2. **✔️ Select Metadata Fields**:
+   - Choose the metadata fields you want to include in your export (e.g., 🆔 ID, 🏷️ Title, 🌐 URL).
+
+3. **🔍 Filter by Author**:
+   - Use the dropdown to filter 🖼️ media by 👤 author or select `🧑‍💻 All` for all 🖼️ media items.
+
+4. **📂 Choose Export Type**:
+   - Select between `📄 CSV File` or `📜 Output here`.
+
+5. **📤 Export Data**:
+   - Click `🚀 Export Now` to generate the 📄 file or display results.
+
+---
+
+## 📸 Screenshots
+
+1. **🛠️ Admin Page Interface**:
+   ![🛠️ Admin Page UI](screenshot-admin-ui.png)
+
+2. **📋 Export Results Displayed On-Screen**:
+   ![📋 Export Display](screenshot-export-display.png)
+
+3. **📄 Exported CSV File Example**:
+   ![📄 Exported CSV](screenshot-exported-csv.png)
+
+---
+
+## ❓ FAQs
+
+### 1. ❓ Who can use this plugin?
+👩‍💻 Anyone with access to the WordPress admin dashboard can use this plugin.
+
+### 2. ❓ Does the plugin support custom post types?
+🛑 No, the plugin is specifically designed for the WordPress 🖼️ media library.
+
+### 3. ❓ Can I use this plugin with multisite WordPress setups?
+✅ Yes, the plugin works seamlessly with multisite installations.
+
+---
+
+## ⚙️ Troubleshooting
+
+### 🛠️ Issue: Export button not working
+- **🔧 Solution**: Ensure that JavaScript is enabled in your 🌐 browser and there are no conflicts with other 🔌 plugins.
+
+### 🛠️ Issue: Missing metadata in export
+- **🔧 Solution**: Verify that the selected metadata exists for the chosen 🖼️ media items.
+
+### 🛠️ Issue: CSV file not downloading
+- **🔧 Solution**: Check your 🌐 browser's download settings and 📂 permissions.
+
+---
+
+## 💬 Support and Feedback
+
+If you need 🤝 support or have feedback, use the following options:
+
+- **👨‍💻 Hire Me**: [🔗 Hire me on a project](https://yourportfolio.com)
+- **☕ Donate**: [🔗 Buy me a Coffee](https://www.paypal.com/donate?business=your-paypal-email@example.com)
+- **⭐ Leave a Rating**: [🔗 Rate on WordPress.org](https://wordpress.org/support/plugin/mediaexport-master/reviews/)
+- **🐦 Tweet Me**: [🔗 @YourTwitterHandle](https://twitter.com/YourTwitterHandle)
+- **🎫 Create Support Ticket**: [🔗 Support Portal](https://yourwebsite.com/support)
+- **✉️ Email Me**: [🔗 Write an Email](mailto:your-email@example.com)
+
+---
+
+## 👨‍💻 Developer Info
+
+Developed by: [👨‍💻 Atif Syed](https://github.com/iAtifSyed)
+
+For 🤝 contributions and 🐛 bug reports, visit the [🔗 GitHub repository](https://github.com/iAtifSyed/MediaExportMaster).
+
+---
+
+Thank you for using MediaExport Master! 🙌
+
