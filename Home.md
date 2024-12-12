@@ -160,4 +160,3 @@ For 🤝 contributions and 🐛 bug reports, visit the [🔗 GitHub repository](
 ---
 
 Thank you for using MediaExport Master! 🙌
-
